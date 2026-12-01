@@ -5,11 +5,16 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: profile-main-updates
+  cancel-in-progress: false
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -21,5 +26,6 @@ jobs:
           git add profile-3d-contrib
           if ! git diff --cached --quiet; then
             git commit -m 'Update 3D contribution calendar'
-            git push
+            git pull --rebase origin main
+            git push origin main
           fi
