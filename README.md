@@ -26,7 +26,7 @@ Projects synchronized from my [portfolio](https://akashdreamer.uk).
 
 <h3>EduElite</h3>
 
-[View project cover on portfolio](https://akashdreamer.uk/uploads/portfolio/2026/12/773c50998a10893737d42e14c97559f4.png)
+<img src="assets/projects/6b86b273ff34fce19d6b804e.webp" width="100%" alt="EduElite project cover" />
 
 <p><strong>Completed · Featured · Started March 2026</strong></p>
 
