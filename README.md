@@ -32,6 +32,14 @@ Projects synchronized from my [portfolio](https://akashdreamer.uk).
 
 <p>The application combines powerful productivity tools such as notes management, task tracking, project management, and event scheduling with intelligent AI-powered</p>
 
+---
+
+<h3>Prerna Supportive Supervision</h3>
+
+<p><strong>Completed · Started May 2023 · Ended November 2026</strong></p>
+
+<p>Prerna Supportive Supervision is a government educational Android application designed to improve the quality of primary education in Uttar Pradesh. The application enables educational officials to conduct real-time school supervision, monitor classroom activities, evaluate teaching practices, and provide on-site guidance to teachers. It streamlines school inspections and supports data-driven decision-making to improve educational standards across the state.</p>
+
 <!-- PROJECTS:END -->
 
 ## Career & education
