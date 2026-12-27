@@ -60,7 +60,73 @@ I build **mobile applications**, **enterprise device management solutions**, and
 </p>
 
 <!-- PROJECTS:START -->
-<!-- Auto-populated on sync -->
+
+<h3>Radhe Radhe - Naam Jaap</h3>
+
+<p><strong>Completed · Featured · Started November 2026</strong></p>
+
+<p>Radhe Radhe – Naam Jaap is a devotional app to chant Shri Radha Rani’s name, track your Jaap, set daily Sankalp, and stay spiritually connected. हर सांस में राधा, हर धड़कन में राधा।</p>
+
+---
+
+<h3>EduElite</h3>
+
+<img src="assets/projects/6b86b273ff34fce19d6b804e.webp" width="100%" alt="EduElite project cover" />
+
+<p><strong>Completed · Featured · Started March 2026</strong></p>
+
+<p>The application combines powerful productivity tools such as notes management, task tracking, project management, and event scheduling with intelligent AI-powered</p>
+
+<p><code>Application</code></p>
+
+---
+
+<h3>Prerna Attendance</h3>
+
+<p><strong>Completed · Started December 2026</strong></p>
+
+<p>An Android-based attendance management application developed for the Basic Education Department, Government of Uttar Pradesh, enabling digital attendance monitoring for teachers, students, and school staff.</p>
+
+<p><code>Java</code></p>
+
+---
+
+<h3>Speedo Express</h3>
+
+<p><strong>Completed · Started May 2026</strong></p>
+
+<p>A mobile logistics application providing on-demand vehicle booking, real-time GPS tracking, transparent fare estimation, digital wallet management, and doorstep delivery services across Delhi NCR.</p>
+
+<p><code>Flutter</code></p>
+
+---
+
+<h3>Edge Computing – Complaint Management System</h3>
+
+<p><strong>Completed · Started May 2025</strong></p>
+
+<p>An Android application designed to streamline complaint management through caller identification, contact information management, and quick access to relevant complaint records, improving operational efficiency</p>
+
+<p><code>Kotlin</code></p>
+
+---
+
+<h3>Gyan Samiksha</h3>
+
+<p><strong>Completed · Started July 2024</strong></p>
+
+<p>An Android application designed to improve teacher training across Uttar Pradesh through real-time feedback, competency-based assessments, performance monitoring, and data-driven insights.</p>
+
+<p><code>Flutter</code></p>
+
+---
+
+<h3>Prerna Supportive Supervision</h3>
+
+<p><strong>Completed · Started May 2023 · Ended November 2026</strong></p>
+
+<p>Prerna Supportive Supervision is a government educational Android application designed to improve the quality of primary education in Uttar Pradesh. The application enables educational officials to conduct real-time school supervision, monitor classroom activities, evaluate teaching practices, and provide on-site guidance to teachers. It streamlines school inspections and supports data-driven decision-making to improve educational standards across the state.</p>
+
 <!-- PROJECTS:END -->
 
 ---
